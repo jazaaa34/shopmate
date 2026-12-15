@@ -1,0 +1,27 @@
+cart
+cart_page
+cart_item_card
+cart_checkout-section()
+
+order
+checkout_page
+checkout_order_item
+checkout_price_details
+order_card
+order_price_row
+order_product_item
+order_total_section
+
+home
+home_product_card
+
+product
+product_price
+
+
+web
+index.html
+razorpay web service
+
+
+flutter run -d chrome --web-port=5000

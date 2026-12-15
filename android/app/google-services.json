@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "233483532233",
+    "project_id": "shopmate-c54ae",
+    "storage_bucket": "shopmate-c54ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233483532233:android:9629d7163eb6b244fe9a18",
+        "android_client_info": {
+          "package_name": "com.example.shopmate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "233483532233-0h29s3cdb144m0vlp92nm3c4aqbl36gm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.shopmate",
+            "certificate_hash": "45fffc6134ec0a8cd03fb914d3965b51bf990e28"
+          }
+        },
+        {
+          "client_id": "233483532233-no3mr0dq4alcqfaccekhmt4cnk9hc57b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-nieFYDQLydnN3MsPrgBxgQsRUkkjW7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "233483532233-no3mr0dq4alcqfaccekhmt4cnk9hc57b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "233483532233-ns4huobv42ihas59ibfbkfae1ll1jiki.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.shopmate"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

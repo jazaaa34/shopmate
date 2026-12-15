@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "shopmate-c54ae",
+          "appId": "1:233483532233:android:9629d7163eb6b244fe9a18",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "shopmate-c54ae",
+          "configurations": {
+            "android": "1:233483532233:android:9629d7163eb6b244fe9a18",
+            "ios": "1:233483532233:ios:00edd538e7c854d0fe9a18",
+            "macos": "1:233483532233:ios:00edd538e7c854d0fe9a18",
+            "web": "1:233483532233:web:fbb8c49d480d8ca2fe9a18",
+            "windows": "1:233483532233:web:8e03e988965e7939fe9a18"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
